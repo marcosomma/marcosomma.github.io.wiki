@@ -1,12 +1,13 @@
-### [Home]()
+### [Home](https://github.com/marcosomma/marcosomma.github.io/wiki)
 ***
 ### Management
-- [Persona]()
-- [OKR's](/OKR's-(Objective-Key-Results))
+- [Persona](https://github.com/marcosomma/marcosomma.github.io/wiki/Persona-Definition)
+- [OKR's](https://github.com/marcosomma/marcosomma.github.io/wiki/OKR's-(Objective-Key-Results))
+- [Task Board](https://github.com/marcosomma/marcosomma.github.io/projects/1)
 ***
 ### Development Tips
-- [BabilonJs]()
-- [Webpack]()
-- [Docker]()
-- [AWS]()
+- [BabilonJs](https://github.com/marcosomma/marcosomma.github.io/wiki/Tips---BabylonJs)
+- [Webpack](https://github.com/marcosomma/marcosomma.github.io/wiki/Tips---Webpack)
+- [Docker](https://github.com/marcosomma/marcosomma.github.io/wiki/Tips---Docker)
+- [AWS](https://github.com/marcosomma/marcosomma.github.io/wiki/Tips---AWS)
 
