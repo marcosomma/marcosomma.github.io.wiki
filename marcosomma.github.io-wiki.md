@@ -1,4 +1,4 @@
-# Welcome to the marcosomma.github.io wiki!
+# Welcome!
 This is project of an interactive and explorative Personal page made in [BabylobJs](https://www.babylonjs.com/), wrapped and builded using [Webpack](https://webpack.js.org/), CI/CD through [Docker](https://www.docker.com/) on [AWS](https://aws.amazon.com/) ES2 instance.
 
 ## Scope
